@@ -4,9 +4,10 @@ Please use this wiki to record any local, project-specific or specialist guideli
 
 ### London projects
 
-Several London-based projects of the 2000s/2010s, including Inscriptions of Aphrodisias, Inscriptions of Libya, Inscriptions of the Northern Black Sea, used a set of shared, very specific specifications for EpiDoc using, including the tokenisation of transcribed text.
+Several London-based projects of the 2000s/2010s, including Inscriptions of Aphrodisias (InsAph), Inscriptions of Libya (IRT, IRCyr, InsLib), Inscriptions of the Northern Black Sea (IOSPE), used a set of shared, very specific specifications for EpiDoc using, including the tokenisation of transcribed text.
 
-* [Word Tagging (tokenisation)](London-Word-Tagging)
+* **[Word Tagging (tokenisation)](London-Word-Tagging)**
+   * See also [Schematron rules](https://github.com/EpiDoc/Source/blob/main/schema/schematron/ircyr-checking.sch)
 * [PersName types](London-PersName-Types)
 * [IOSPE External Apparatus](IOSPE-Apparatus)
 * [IOSPE Header Data](IOSPE-Header)
