@@ -8,10 +8,10 @@ Several London-based projects of the 2000s/2010s, including Inscriptions of Aphr
 
 * **[Word Tagging (tokenisation)](London-Word-Tagging)**
    * See also [Schematron rules](https://github.com/EpiDoc/Source/blob/main/schema/schematron/ircyr-checking.sch)
-* [PersName types](London-PersName-Types)
-* [IOSPE External Apparatus](IOSPE-Apparatus)
-* [IOSPE Header Data](IOSPE-Header)
-* [IOSPE multi-part inscriptions](IOSPE-Multipart)
+* [PersName types](London-PersName-Types) (tba)
+* [IOSPE External Apparatus](IOSPE-Apparatus) (tba)
+* [IOSPE Header Data](IOSPE-Header) (tba)
+* [IOSPE multi-part inscriptions](IOSPE-Multipart) (tba)
 
 ### Your project here!
 
