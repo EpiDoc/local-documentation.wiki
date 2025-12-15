@@ -37,5 +37,5 @@ In IRCyr there were only authority lists for divine and imperial figures. In oth
 ### Full personal name tag might look something like:
 
 ```
-<persName type="attested" key="person17"><name nymRef="#Διογένης">Δηογένου</name></persName>
+<persName type="attested" ref="#person17"><name nymRef="#Διογένης">Δηογένου</name></persName>
 ```
