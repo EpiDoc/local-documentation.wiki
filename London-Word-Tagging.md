@@ -1,5 +1,7 @@
 All original (Greek, Latin, Punic, etc.) characters in the edition, including restored/supplied words, should be tagged with one of the following elements (this is enforced in Oxygen by the project-specific [Schematron](https://github.com/EpiDoc/Source/blob/main/schema/schematron/ircyr-checking.sch) file); spaces and modern punctuation may be left untagged; ancient punctuation should use `<g/>`.
 
+See also EpiDoc Guidelines on [Words and Lemmatisation](https://epidoc.stoa.org/gl/latest/idx-wordslemmata.html).
+
 * **w** - a lexical word, not known to be a proper name etc.
    * if an incomplete word, use the attribute `@part`
       * part="I" - the initial part of a word (i.e. the end is missing or unresolvable)
@@ -22,13 +24,13 @@ All original (Greek, Latin, Punic, etc.) characters in the edition, including re
 
 ### Labelling a person
  
-In addition to tokenization tagging, as mentioned above, any reference to a person (which may be made up of names and/or words/placenames, etc.) should be tagged as `persName`. Each `persName` must take one of the following `@type` values:
+In addition to tokenization tagging, as mentioned above, any reference to a person (which may be made up of names and/or words/placenames, etc.) should be tagged as `<persName>`. Each `<persName>` must take one of the following `@type` values:
 
-* attested - any person attested other than emperors, consuls, gods etc.
-* ruler - a member of the imperial or ruling families (in former projects "emperor")
-* divine - a god, hero, angel, personification or other divine entity
-* other - mostly historical or literary figures (rarely used)
-* consular - only if a consul/archon/priest cited for dating (even more rarely used)
+* **attested** - any person attested other than emperors, consuls, gods etc.
+* **ruler** - a member of the imperial or ruling families (in former projects "emperor")
+* **divine** - a god, hero, angel, personification or other divine entity
+* **other** - mostly historical or literary figures (rarely used)
+* **consular** - only if a consul/archon/priest cited for dating (even more rarely used)
 
 Example:
 
@@ -41,11 +43,7 @@ Example:
 ```
 
 ### Schematron enforcement
- 
 
-As noted above, the project-specific Schematron schema will flag an error if the rules under Tokenization above are not followed. In other words, if any alphabetic character in Latin or Greek (or indeed any other character except for recognised punctuation) is not tagged with one or more of w, name, placename, num, g, abbr or orig, a validation error will occur.
+As noted above, the project-specific Schematron schema will flag an error if the rules under Tokenization above are not followed. In other words, if any alphabetic character in Latin or Greek (or indeed any other character except for recognised punctuation) is not tagged with one or more of `<w>`, `<name>`, `<placename>`, `<num>`, `<g>`, `<abbr>` or `<orig>`, a validation error will occur.
 
- 
-
-In addition, any name tag must appear inside either persName or placename, or a validation error will occur.
-
+In addition, any `<name>` tag must appear inside either `<persName>` or `<placename>`, or a validation error will occur.
